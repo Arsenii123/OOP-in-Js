@@ -1,0 +1,25 @@
+import{Customer} from "./entities/Customer.js";
+import{Order} from "./entities/Order.js";
+import{Cart} from "./entities/Cart.js";
+import{Product} from "./entities/Product.js";
+import{Category} from "./entities/Category.js";
+import{Manufacturer} from "./entities/Manufacturer.js";
+let customer=new Customer();
+let product=new Product("a","a",20,5);
+let cart=new Cart([new Product("a")]);
+let order=new Order();
+let category=new Category();
+let manufacturer=new Manufacturer();
+customer.makeOrder(order);
+cart.addProduct(new Product());
+cart.addProduct(new Product(),1);
+console.log(product.getInfo());
+category.addProduct(new Product());
+manufacturer.isPosting(new Product("a"));
+console.log(Product);
+console.log(Manufacturer);
+console.log(Customer);
+console.log(Category);
+console.log(Cart);
+console.log(Order);
+
